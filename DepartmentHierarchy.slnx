@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="DepartmentHierarchy.Tests/DepartmentHierarchy.Tests.csproj" />
+  <Project Path="DepartmentHierarchy/DepartmentHierarchy.csproj" />
+</Solution>
